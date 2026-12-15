@@ -1,0 +1,26 @@
+# 个人数据与自动备份（严禁提交到公开仓库！）
+data/
+导入报表/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# 前端开发临时依赖（运行不需要 Node，仓库已附带编译好的 web/app.js）
+source/node_modules/
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 平台报表导出文件（防止误传个人后台数据）
+*.csv
+*.xlsx
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
